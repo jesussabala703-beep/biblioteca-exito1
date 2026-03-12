@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sin_mascaras",
+    "categoria": "seduccion",
+    "titulo": "1. Sin Máscara 🌹",
+    "imagen": "https://photos.app.goo.gl/dmAc9y2gc5qBtqvH8",
+    "copy": "Domina el arte de la persuasión y la psicología social. Aprende a leer a los demás y a proyectar una imagen de alto valor.",
+    "precio": "Consultar"
+  },
+  {
+    "id": "mente_acero",
+    "categoria": "mentalidad",
+    "titulo": "1. Mente de Acero 🧠",
+    "imagen": "https://raw.githubusercontent.com/jesussabala703-beep/biblioteca-exito1/main/portada_mentalidad.jpg",
+    "copy": "Forja una disciplina inquebrantable. El manual definitivo para la élite que busca dominar sus emociones y su destino.",
+    "precio": "Consultar"
+  }
+]
